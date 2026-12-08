@@ -11,4 +11,6 @@
 
 CP2: ĐẠT; hoàn thiện verifier C0/C1, objective GRPO/DAPO và reward callbacks; bổ sung 8 ca âm hồi quy.
 
+CP3: ĐẠT theo kết quả kiểm tra. Chưa có log/trace train GPU; metric vẫn để trống.
+
 Nếu chưa có run GPU, ghi `CHƯA ĐO` ở các mục cần số liệu và nêu lý do. Với mỗi kết quả định lượng, chỉ rõ nguồn, đơn vị và mẫu số.
